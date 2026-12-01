@@ -1,0 +1,10 @@
+{
+  "description": "Explore a pixel-art room transforming from night to morning with an interactive glass switch, evolving music, and a playful cat-and-puppy story.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

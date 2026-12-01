@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Instrument Serif", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: rgb(19, 16, 43);
+  }
+  body {
+    margin: 0;
+  }
+}
+
+/* the page's colours are driven by the switch (see engine.ts) */
+.daybreak {
+  --bg: rgb(19, 16, 43);
+  --fg: rgb(232, 226, 250);
+  --mute: rgb(146, 138, 188);
+  --line: rgba(232, 226, 250, 0.18);
+  background: var(--bg);
+  color: var(--fg);
+}
